@@ -50,7 +50,7 @@
   <ItemGroup>
     <!-- YamlDotNet is the .NET-idiomatic YAML library; used by POM
          to mirror Python's ``PromptObjectModel.from_yaml/to_yaml``. -->
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
     <!-- JsonSchema.Net (json-everything) is the .NET-idiomatic Draft 2020-12
          JSON Schema validator, the analogue of Python's jsonschema-rs
          (Draft202012Validator), Go's santhosh-tekuri/jsonschema, Rust's
